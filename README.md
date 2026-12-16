@@ -62,7 +62,7 @@ Contactame en: <a href="mailto:lautaro.tocchetti@gmail.com">lautaro.tocchetti@gm
 <h2><img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="25px"> Estadísticas de GitHub</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lautarotocchetti-hub&show_icons=true&theme=tokyonight&locale=es&custom_title=Estadísticas%20de%20Lautaro" height="180"/>
+  <img src="./profile/stats.svg" height="180"/>
   <img src="https://streak-stats.demolab.com/?user=lautarotocchetti-hub&theme=material-palenight&locale=es" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lautarotocchetti-hub&layout=compact&theme=tokyonight&locale=es" height="180"/>
+  <img src="./profile/top-langs.svg" height="180"/>
 </div>
