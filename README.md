@@ -55,7 +55,7 @@ Contactame en: <a href="mailto:lautaro.tocchetti@gmail.com">lautaro.tocchetti@gm
 
 <h4>Redes y contacto</h4>
 <p>
-  <a href="https://github.com/lautarotocchetti-hub" target="_blank"><img alt="github" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/lautarotocchetti" target="_blank"><img alt="github" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="mailto:lautaro.tocchetti@gmail.com"><img alt="gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
