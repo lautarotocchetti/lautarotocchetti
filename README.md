@@ -63,6 +63,6 @@ Contactame en: <a href="mailto:lautaro.tocchetti@gmail.com">lautaro.tocchetti@gm
 
 <div align="center">
   <img src="./profile/stats.svg" height="180"/>
-  <img src="https://streak-stats.demolab.com/?user=lautarotocchetti-hub&theme=material-palenight&locale=es" height="180"/>
+  <img src="https://streak-stats.demolab.com/?user=lautarotocchetti&theme=material-palenight&locale=es" height="180"/>
   <img src="./profile/top-langs.svg" height="180"/>
 </div>
